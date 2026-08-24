@@ -1,6 +1,6 @@
 # ko-technical-analysis
 Measurement choices and performance attribution: a case study on Coca-Cola, 2000-2026
-# Measurement Choices and Performance Attribution: Coca-Cola, 2000–2026
+# Measurement Choices and Performance Attribution: Coca-Cola, 2000-2026
 
 A case study in how measurement decisions - benchmark selection, start date, and price series adjustment - change the conclusions drawn about a security's performance. Coca-Cola (KO) is the subject; the methodology is the point.
 
@@ -29,13 +29,13 @@ KO returned 578% on a total-return basis from 2000 to 2026. SPY returned 740%. A
 
 **4. KO's relative performance is countercyclical.**
 
-Outperformance concentrated in the 2000–2003 and 2008–2012 drawdowns; underperformance during the 2004–2007 and 2013–2026 advances. The defensive profile is visible directly in the relative strength series rather than inferred from the sector label.
+Outperformance concentrated in the 2000-2003 and 2008-2012 drawdowns; underperformance during the 2004-2007 and 2013-2026 advances. The defensive profile is visible directly in the relative strength series rather than inferred from the sector label.
 
 **5. Visual chart reading understates signal frequency by a large margin.**
 
-A 50-day SMA crossing rule generates approximately 20 signals per year on KO. Visual estimation from a compressed 26-year chart produced counts roughly 75% below the programmatic count (17 estimated vs. 79 actual for 2004–2007; 21 vs. 76 for 2012-2015).
+A 50-day SMA crossing rule generates approximately 20 signals per year on KO. Visual estimation from a compressed 26-year chart produced counts roughly 75% below the programmatic count (17 estimated vs. 79 actual for 2004-2007; 21 vs. 76 for 2012-2015).
 
-The crossing rate is also stable across regimes, 79 crossings in the range-bound 2004–2007 window versus 76 in the trending 2012–2015 window. Whatever distinguishes a favorable period for a trend-following rule, it is not signal frequency.
+The crossing rate is also stable across regimes, 79 crossings in the range-bound 2004-2007 window versus 76 in the trending 2012-2015 window. Whatever distinguishes a favorable period for a trend-following rule, it is not signal frequency.
 
 **6. Dividend adjustment materially distorts price-based signals.**
 
@@ -51,9 +51,9 @@ Predictions were recorded before each test. Three of four were falsified.
 | Prediction | Outcome | Revision |
 |---|---|---|
 | KO's 2023 drawdown was driven by the regional banking crisis | Wrong. No transmission channel exists between regional bank failures and a consumer staple. The 2023 weakness reflects staples underperformance during the AI-led megacap rally. | Attribution requires an identified mechanism, not temporal coincidence. |
-| KO would outperform SPY, 2000–2026 | Wrong by 19 percentage points. | Prediction was based on brand reputation rather than valuation or return data. Business quality and investment return are distinct; KO's ~45x trailing earnings multiple in 1999 was the likely dominant driver of the shortfall. |
-| XLP would beat SPY, 2013–2026 | Wrong. XLP lagged by 317 points. | Sector outperformance was front-loaded in 2000–2009 and fully eroded by 2025. |
-| KO would lag XLP, 2013–2026 | Wrong. KO led XLP by 25 points. | Reversed the conclusion from KO-specific weakness to sector-driven weakness. |
+| KO would outperform SPY, 2000-2026 | Wrong by 19 percentage points. | Prediction was based on brand reputation rather than valuation or return data. Business quality and investment return are distinct; KO's ~45x trailing earnings multiple in 1999 was the likely dominant driver of the shortfall. |
+| XLP would beat SPY, 2013-2026 | Wrong. XLP lagged by 317 points. | Sector outperformance was front-loaded in 2000-2009 and fully eroded by 2025. |
+| KO would lag XLP, 2013-2026 | Wrong. KO led XLP by 25 points. | Reversed the conclusion from KO-specific weakness to sector-driven weakness. |
 
 Recording predictions in advance is what makes the measurement informative. Without a stated prior, any result can be rationalized after the fact.
 
@@ -86,7 +86,7 @@ Run scripts in order:
 
 **Source.** Yahoo Finance via the `yfinance` package. This is an unofficial wrapper around undocumented endpoints, with no service guarantee and no published adjustment methodology. It is adequate for this exercise and would not be adequate for regulated work product.
 
-**Benchmark caveat.** KO is itself a constituent of XLP, historically around 8–10% of the fund. The KO/XLP ratio is therefore biased toward 1.0, and KO's genuine outperformance against the remainder of the sector is somewhat larger than the 0.951 figure indicates.
+**Benchmark caveat.** KO is itself a constituent of XLP, historically around 8-10% of the fund. The KO/XLP ratio is therefore biased toward 1.0, and KO's genuine outperformance against the remainder of the sector is somewhat larger than the 0.951 figure indicates.
 
 **Not tested.** This study measures and attributes historical performance. It does not:
 
