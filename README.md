@@ -2,11 +2,10 @@
 Measurement choices and performance attribution: a case study on Coca-Cola, 2000-2026
 # Measurement Choices and Performance Attribution: Coca-Cola, 2000–2026
 
-A case study in how measurement decisions — benchmark selection, start date, and price series adjustment — change the conclusions drawn about a security's performance. Coca-Cola (KO) is the subject; the methodology is the point.
+A case study in how measurement decisions - benchmark selection, start date, and price series adjustment - change the conclusions drawn about a security's performance. Coca-Cola (KO) is the subject; the methodology is the point.
 
 The headline result: KO's price chart shows a strong, sustained uptrend since 2011. KO also underperformed the S&P 500 by 162 percentage points over the full period. Both statements are true, and the first one is what you see if you look at a single-security chart without a benchmark.
 
----
 
 ## Key findings
 
@@ -34,9 +33,9 @@ Outperformance concentrated in the 2000–2003 and 2008–2012 drawdowns; underp
 
 **5. Visual chart reading understates signal frequency by a large margin.**
 
-A 50-day SMA crossing rule generates approximately 20 signals per year on KO. Visual estimation from a compressed 26-year chart produced counts roughly 75% below the programmatic count (17 estimated vs. 79 actual for 2004–2007; 21 vs. 76 for 2012–2015).
+A 50-day SMA crossing rule generates approximately 20 signals per year on KO. Visual estimation from a compressed 26-year chart produced counts roughly 75% below the programmatic count (17 estimated vs. 79 actual for 2004–2007; 21 vs. 76 for 2012-2015).
 
-The crossing rate is also stable across regimes — 79 crossings in the range-bound 2004–2007 window versus 76 in the trending 2012–2015 window. Whatever distinguishes a favorable period for a trend-following rule, it is not signal frequency.
+The crossing rate is also stable across regimes, 79 crossings in the range-bound 2004–2007 window versus 76 in the trending 2012–2015 window. Whatever distinguishes a favorable period for a trend-following rule, it is not signal frequency.
 
 **6. Dividend adjustment materially distorts price-based signals.**
 
@@ -44,7 +43,6 @@ On the dividend-adjusted series, KO's January 2000 close appears as $13.44; the 
 
 Signal generation and return measurement therefore require separate series.
 
----
 
 ## Documented predictions and revisions
 
@@ -59,7 +57,6 @@ Predictions were recorded before each test. Three of four were falsified.
 
 Recording predictions in advance is what makes the measurement informative. Without a stated prior, any result can be rationalized after the fact.
 
----
 
 ## Reproduction
 
@@ -84,7 +81,6 @@ Run scripts in order:
 
 `ko_raw.csv` is committed so the charts can be reproduced without re-querying the data source.
 
----
 
 ## Data and limitations
 
@@ -100,9 +96,6 @@ Run scripts in order:
 - control for valuation, factor exposure, or currency
 - establish causation for any attribution
 
-A pre-registered hypothesis test was drafted for a breakout rule on KO — including non-overlap constraints, Bonferroni adjustment for multiple parameter values, an untouched holdout window, and a stated falsification condition — but was not executed. It is retained in `docs/` as an appendix.
-
----
 
 ## Tools
 
